@@ -1,5 +1,4 @@
 // A number is odd or Even
-
 let number = 7;
 if (number %2==0){
     console.log("Even")
@@ -10,14 +9,12 @@ if (number %2==0){
 //Swap two numbers
 let a = 10;
 let b =13;
-
 let temp =a;
 a=b;
 b=temp;
 console.log(a,b);
 
 //Calculate the square of numbers
-
 let value =10;
 console.log(value ** 2);
 
@@ -37,7 +34,6 @@ console.log("FAIL");
 }
 
 //Mini DSA Challenge
-
 let p =25;
 let q = 80;
 let r = 45;
